@@ -8,14 +8,13 @@ It allows you to add, view, categorize, and calculate expenses directly from the
 This project demonstrates:
 
 Object-Oriented Programming (OOP)
-
 Java Collections Framework
-
 CLI-based User Interaction
-
 Modular Code Structure
 
+
 ✨ Features
+
 
 🔹 Add new expenses with date & category
 🔹 View all recorded expenses
@@ -23,6 +22,7 @@ Modular Code Structure
 🔹 Calculate total expenses
 🔹 Generate category-wise summary report
 🔹 Clean and structured menu-driven interface
+
 
 🖥️ Application Preview (CLI Menu)
         Expense Tracker
@@ -33,26 +33,44 @@ _________________________________
 3. Categorize Expense
 4. Calculate Expense
 5. View Summary Report
+
+   
 🛠️ Tech Stack
+
+
 Technology	Usage
-Java	Core Programming
-Scanner	User Input Handling
+Java	        Core Programming
+Scanner	        User Input Handling
 ArrayList	Data Storage
-OOP	Structured Design
+OOP	        Structured Design
+
+
 📂 Project Structure
+
+
 📦 ExpensesTracker
  ┣ 📄 Main.java
  ┣ 📄 calculateExpense.java
+
+ 
 ⚙️ Installation & Setup
+
+
 1️⃣ Clone the Repository
 git clone https://github.com/shivrajcodez/ExpensesTracker.git
+
 2️⃣ Navigate to the Project Folder
 cd ExpensesTracker
+
 3️⃣ Compile the Program
 javac Main.java calculateExpense.java
+
 4️⃣ Run the Application
 java Main
+
+
 📊 How It Works
+
 
 User selects an option from the menu.
 
@@ -65,7 +83,9 @@ Summary reports group expenses by category.
 ⚠ Note:
 Currently, data is stored in memory and will reset after the program exits.
 
+
 🔥 Future Improvements
+
 
 ✅ File handling for permanent storage
 
@@ -77,7 +97,9 @@ Currently, data is stored in memory and will reset after the program exits.
 
 ✅ Budget limit alerts
 
+
 🎯 Learning Outcomes
+
 
 This project strengthens understanding of:
 
@@ -91,7 +113,9 @@ Data structures
 
 Modular programming
 
+
 🤝 Contributing
+
 
 Contributions are welcome!
 
@@ -103,11 +127,15 @@ Commit your changes
 
 Submit a Pull Request
 
+
 📜 License
+
 
 This project is open-source.
 
+
 👨‍💻 Author
+
 
 Shivraj Mohite
 🔗 GitHub: https://github.com/shivrajcodez
