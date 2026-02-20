@@ -1,94 +1,115 @@
-🧾 Expense Tracker (Java)
+💸 Expense Tracker – Java CLI Application
+<p align="center"> <b>A clean and simple Command-Line Expense Management System built using Java</b> <br> Track • Categorize • Analyze • Improve Spending Habits </p>
+🚀 Overview
 
-A simple command-line Expense Tracker written in Java to help you log, view, categorize, and summarize your expenses.
+Expense Tracker is a lightweight Java-based CLI application that helps users manage daily expenses efficiently.
+It allows you to add, view, categorize, and calculate expenses directly from the terminal.
 
-📌 This project allows users to:
+This project demonstrates:
 
-➕ Add new expenses with date and category
+Object-Oriented Programming (OOP)
 
-👀 View all expenses
+Java Collections Framework
 
-🗂 Re-categorize expenses
+CLI-based User Interaction
 
-📊 Calculate the total amount spent
+Modular Code Structure
 
-📋 View a summary report by category
+✨ Features
 
-🔧 Features
+🔹 Add new expenses with date & category
+🔹 View all recorded expenses
+🔹 Update / categorize existing expenses
+🔹 Calculate total expenses
+🔹 Generate category-wise summary report
+🔹 Clean and structured menu-driven interface
 
-✔ Add new expense records
-✔ View all logged expenses
-✔ Change category of an expense
-✔ Calculate total expenses
-✔ Display summary of total spending by category
-
-📁 Project Structure
-📦 ExpensesTracker
- ┣ 📄 Main.java
- ┣ 📄 calculateExpense.java
-▶ How It Works
-
-Running the program presents a menu:
-
-Expense Tracker
-_____________________________
-0. Exit Program
+🖥️ Application Preview (CLI Menu)
+        Expense Tracker
+_________________________________
+0. Exit from Program
 1. Add Expense
 2. View Expense
 3. Categorize Expense
 4. Calculate Expense
 5. View Summary Report
-
-Users can select options to perform the respective actions interactively.
-
-🚀 Getting Started
-🧾 Prerequisites
-
-You need to have:
-
-✔ Java JDK installed (version 8 or above)
-✔ Command line / terminal access
-
-📌 Run Locally
-
-Clone the Repo
-
+🛠️ Tech Stack
+Technology	Usage
+Java	Core Programming
+Scanner	User Input Handling
+ArrayList	Data Storage
+OOP	Structured Design
+📂 Project Structure
+📦 ExpensesTracker
+ ┣ 📄 Main.java
+ ┣ 📄 calculateExpense.java
+⚙️ Installation & Setup
+1️⃣ Clone the Repository
 git clone https://github.com/shivrajcodez/ExpensesTracker.git
-
-Navigate to the Project
-
+2️⃣ Navigate to the Project Folder
 cd ExpensesTracker
-
-Compile the Java files
-
+3️⃣ Compile the Program
 javac Main.java calculateExpense.java
-
-Run the Application
-
+4️⃣ Run the Application
 java Main
-🧠 How It Works (Short Overview)
+📊 How It Works
 
-You are prompted to enter an expense amount, date, and category.
+User selects an option from the menu.
 
-Each expense is stored in an in-memory list.
+Expense details (Amount, Date, Category) are stored in memory.
 
-The app maintains a category-wise total so you can see how much you spent per category.
+The system calculates totals dynamically.
 
-(All data is lost once the program exits, as persistence isn’t implemented.)
+Summary reports group expenses by category.
 
-💡 Example Usage
-Enter Amount: 150.0
-Date (YYYY-MM-DD): 2026-02-20
-Enter Category: Food
+⚠ Note:
+Currently, data is stored in memory and will reset after the program exits.
 
-1. Amount: Rs.150.00 Date: 2026-02-20 Category: Food
+🔥 Future Improvements
 
+✅ File handling for permanent storage
 
-📌 Notes
+✅ GUI version using JavaFX or Swing
 
-✔ This project is a great starting point for learning Java basics like classes, collections, and I/O.
-✔ It can be extended with file persistence, GUI, or database support.
+✅ Database integration (MySQL/PostgreSQL)
 
-🧑‍💻 Contributing
+✅ Monthly expense analytics
 
-Feel free to fork, improve this project (like adding file storage or a GUI), and submit a pull request.
+✅ Budget limit alerts
+
+🎯 Learning Outcomes
+
+This project strengthens understanding of:
+
+Java fundamentals
+
+OOP principles
+
+Control flow & loops
+
+Data structures
+
+Modular programming
+
+🤝 Contributing
+
+Contributions are welcome!
+
+Fork the repository
+
+Create a feature branch
+
+Commit your changes
+
+Submit a Pull Request
+
+📜 License
+
+This project is open-source.
+
+👨‍💻 Author
+
+Shivraj Mohite
+🔗 GitHub: https://github.com/shivrajcodez
+
+⭐ If you like this project, consider giving it a star!
